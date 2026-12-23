@@ -9,20 +9,20 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "click==8.5.1",
-    "cloup==4.0.0",
-    "grpcio[protobuf]==1.85.1",
+    "cloup==4.1.1",
+    "grpcio[protobuf]==1.86.1",
     "nidaqmx==1.7.0",
-    "numpy==2.5.4",
+    "numpy==2.5.5",
     "omegaconf==2.4.0",
     "pint==0.26.2",
-    "pydantic==2.14.3",
-    "pymodbus[serial]==3.16.2",
-    "reactivex==6.1.0",
+    "pydantic==2.14.4",
+    "pymodbus[serial]==3.16.3",
+    "reactivex==6.1.2",
     "rich==15.0.0",
     "tenacity==9.2.1",
     "textual==8.2.8",
     "textual-plotext==1.0.1",
-    "xarray==2026.9.0",
+    "xarray==2026.12.0",
 ]
 
 [project.scripts]
